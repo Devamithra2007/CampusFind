@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="packBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#ffedd5"/>
+    </linearGradient>
+    <linearGradient id="bagFabric" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <filter id="packShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="400" height="300" rx="16" fill="url(#packBg)"/>
+  <ellipse cx="200" cy="255" rx="100" ry="18" fill="#cbd5e1" opacity="0.4"/>
+  <g filter="url(#packShadow)">
+    <!-- Top Handle -->
+    <path d="M175 60 C175 42 225 42 225 60" stroke="#0d9488" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <!-- Main Backpack Body -->
+    <path d="M135 90 C135 68 165 60 200 60 C235 60 265 68 265 90 V235 C265 245 255 250 200 250 C145 250 135 245 135 235 Z" fill="url(#bagFabric)"/>
+    <!-- Top Zipper arch -->
+    <path d="M145 100 C155 85 180 80 200 80 C220 80 245 85 255 100" stroke="#64748b" stroke-width="2.5" stroke-dasharray="3 2" fill="none"/>
+    <!-- Front Compartment -->
+    <rect x="150" y="145" width="100" height="85" rx="12" fill="#0f172a" stroke="#0d9488" stroke-width="2"/>
+    <line x1="160" y1="170" x2="240" y2="170" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+    <!-- Campus Logo Tag on Bag -->
+    <rect x="188" y="190" width="24" height="16" rx="3" fill="#0d9488"/>
+    <text x="200" y="202" font-family="system-ui" font-size="9" font-weight="bold" fill="#ffffff" text-anchor="middle">CF</text>
+    <!-- Side Water Bottle Mesh Pocket -->
+    <path d="M265 160 Q280 180 265 210 Z" fill="#475569" stroke="#64748b"/>
+  </g>
+</svg>

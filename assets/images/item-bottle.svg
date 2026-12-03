@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="botBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0fdfa"/>
+      <stop offset="100%" stop-color="#ccfbf1"/>
+    </linearGradient>
+    <linearGradient id="cyanBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="40%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+    <filter id="bShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#0369a1" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <rect width="400" height="300" rx="16" fill="url(#botBg)"/>
+  <ellipse cx="200" cy="255" rx="75" ry="16" fill="#94a3b8" opacity="0.3"/>
+  <g filter="url(#bShadow)">
+    <!-- Cap Loop -->
+    <path d="M185 35 C185 24 215 24 215 35 V48 H185 Z" fill="#1e293b"/>
+    <!-- Lid / Cap -->
+    <rect x="175" y="48" width="50" height="24" rx="6" fill="#334155"/>
+    <rect x="180" y="70" width="40" height="12" rx="2" fill="#64748b"/>
+    <!-- Main Bottle Cylinder -->
+    <path d="M165 95 C165 82 180 82 180 82 H220 C220 82 235 82 235 95 V240 C235 248 225 252 200 252 C175 252 165 248 165 240 Z" fill="url(#cyanBody)"/>
+    <!-- Campus Sticker -->
+    <circle cx="200" cy="155" r="24" fill="#ffffff" stroke="#e0f2fe" stroke-width="2"/>
+    <polygon points="200,138 206,149 218,151 210,160 212,172 200,166 188,172 190,160 182,151 194,149" fill="#0284c7"/>
+    <text x="200" y="196" font-family="system-ui, sans-serif" font-size="11" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="1.5">HYDRO CAMPUS</text>
+    <!-- Highlight shine -->
+    <path d="M174 95 L174 238" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+  </g>
+</svg>

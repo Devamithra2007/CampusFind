@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Report a Lost Item – CampusFind</title>
+  <meta name="description" content="Report a missing or misplaced item on campus. Our automated matching network will help locate and recover your belongings.">
+
+  <!-- Favicon / Shield Crest -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/campus-badge.svg">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/report.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="report-page-wrapper">
+
+  <!-- ==================== HEADER / NAVBAR ==================== -->
+  <header class="navbar-header" id="main-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="CampusFind Home">
+        <div class="brand-badge">
+          <img src="assets/images/campus-badge.svg" alt="CampusFind Logo Crest" width="38" height="38">
+        </div>
+        <div class="brand-text">
+          Campus<span>Find</span>
+          <span class="brand-tag">PORTAL</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu-links" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="index.html#uniqueness" class="nav-link">Why CampusFind</a>
+        <a href="index.html#how-it-works" class="nav-link">How It Works</a>
+        <a href="index.html#features" class="nav-link">Features</a>
+        <a href="index.html#items" class="nav-link">Recent Items</a>
+        <a href="index.html#contact" class="nav-link">Contact</a>
+
+        <div class="nav-menu-auth-group" id="mobile-nav-auth-area">
+          <a href="login.html" class="btn btn-outline btn-sm">Log In</a>
+          <a href="register.html" class="btn btn-primary btn-sm">Register</a>
+        </div>
+      </nav>
+
+      <div class="nav-actions" id="nav-actions-area">
+        <a href="login.html" class="btn btn-outline btn-sm">Log In</a>
+        <a href="register.html" class="btn btn-primary btn-sm">Register</a>
+      </div>
+
+      <button class="nav-hamburger" id="nav-hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main class="report-main-content">
+    <div class="report-container">
+      
+      <!-- Clickable Breadcrumb -->
+      <nav class="report-breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+          Home
+        </a>
+        <span class="breadcrumb-separator">/</span>
+        <span class="breadcrumb-current">Report Lost Item</span>
+      </nav>
+
+      <!-- Page Header -->
+      <header class="report-page-header">
+        <div class="report-header-badge lost">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+          Lost Item Registration
+        </div>
+        <h1>Report a Lost Item</h1>
+        <p>Tell us what you lost and help us bring it back to you. We will alert campus finders and cross-match with recovered items in real-time.</p>
+      </header>
+
+      <!-- Main Form -->
+      <form id="report-item-form" class="report-form" data-report-type="lost" novalidate>
+        
+        <!-- Two-Column Top Section -->
+        <div class="report-top-grid">
+          
+          <!-- LEFT CARD: IMAGE UPLOAD -->
+          <section class="report-card" aria-labelledby="photo-heading">
+            <div class="report-card-header">
+              <h2 class="report-card-title" id="photo-heading">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+                Item Photo
+              </h2>
+              <p class="report-card-subtitle">A clear photo can help identify your item faster.</p>
+            </div>
+
+            <div class="upload-dropzone-container">
+              <!-- Drag and Drop Area -->
+              <div class="drop-zone" id="drop-zone" tabindex="0" role="button" aria-label="Upload item photo">
+                <div class="drop-zone-icon">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+                </div>
+                <div class="drop-zone-primary-text">Drag &amp; Drop your image here</div>
+                <div class="drop-zone-secondary-text">or Browse from your device</div>
+                <div class="drop-zone-hint">PNG, JPG or JPEG &bull; Maximum 5 MB</div>
+                <input type="file" id="item-photo-input" class="file-input-hidden" accept="image/png, image/jpeg, image/jpg" aria-label="Upload photo">
+              </div>
+
+              <!-- Preview State (Hidden initially) -->
+              <div class="image-preview-wrapper" id="image-preview-wrapper">
+                <div class="preview-thumb-box">
+                  <img src="" alt="Item photo preview" id="preview-image">
+                </div>
+                <div class="preview-meta-row">
+                  <div class="preview-file-details">
+                    <span class="preview-file-name" id="preview-name">photo.jpg</span>
+                    <span class="preview-file-size" id="preview-size">0 KB</span>
+                  </div>
+                  <button type="button" class="btn btn-outline btn-remove-photo" id="btn-remove-photo">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                    Remove
+                  </button>
+                </div>
+              </div>
+
+              <div id="photo-feedback" class="field-feedback" aria-live="polite"></div>
+            </div>
+          </section>
+
+          <!-- RIGHT CARD: ITEM INFORMATION -->
+          <section class="report-card" aria-labelledby="info-heading">
+            <div class="report-card-header">
+              <h2 class="report-card-title" id="info-heading">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                Item Information
+              </h2>
+              <p class="report-card-subtitle">Basic specifics to catalog and categorize your lost possession.</p>
+            </div>
+
+            <!-- Item Name -->
+            <div class="report-form-group">
+              <label class="report-label" for="item-name">
+                Item Name <span class="required-mark">*</span>
+              </label>
+              <div class="report-input-wrapper">
+                <input 
+                  type="text" 
+                  id="item-name" 
+                  class="report-input" 
+                  placeholder="e.g. Black Leather Wallet" 
+                  required
+                >
+              </div>
+            </div>
+
+            <!-- Category -->
+            <div class="report-form-group">
+              <label class="report-label" for="item-category">
+                Category <span class="required-mark">*</span>
+              </label>
+              <div class="report-input-wrapper">
+                <select id="item-category" class="report-input" required>
+                  <option value="" disabled selected>Select category</option>
+                  <option value="Electronics">Electronics</option>
+                  <option value="Documents">Documents</option>
+                  <option value="Wallets">Wallets</option>
+                  <option value="Bags">Bags</option>
+                  <option value="Books">Books</option>
+                  <option value="Clothing">Clothing</option>
+                  <option value="Accessories">Accessories</option>
+                  <option value="Keys">Keys</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Date & Time Row -->
+            <div class="report-fields-row">
+              <div class="report-form-group">
+                <label class="report-label" for="item-date">
+                  Date Lost <span class="required-mark">*</span>
+                </label>
+                <div class="report-input-wrapper">
+                  <input type="date" id="item-date" class="report-input" required>
+                </div>
+              </div>
+
+              <div class="report-form-group">
+                <label class="report-label" for="item-time">
+                  Approximate Time
+                </label>
+                <div class="report-input-wrapper">
+                  <input type="time" id="item-time" class="report-input">
+                </div>
+              </div>
+            </div>
+
+            <!-- Location -->
+            <div class="report-form-group">
+              <label class="report-label" for="item-location">
+                Where did you lose it? <span class="required-mark">*</span>
+              </label>
+              <div class="report-input-wrapper">
+                <select id="item-location" class="report-input" required>
+                  <option value="" disabled selected>Select campus location</option>
+                  <option value="Main Block">Main Block</option>
+                  <option value="Library">Library</option>
+                  <option value="Canteen">Canteen</option>
+                  <option value="Hostel">Hostel</option>
+                  <option value="Computer Lab">Computer Lab</option>
+                  <option value="Seminar Hall">Seminar Hall</option>
+                  <option value="Auditorium">Auditorium</option>
+                  <option value="Sports Ground">Sports Ground</option>
+                  <option value="Parking Area">Parking Area</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+
+              <!-- Dynamic "Other" Location Input -->
+              <div class="other-location-group" id="other-location-group">
+                <label class="report-label" for="item-location-other" style="font-size: 0.8rem; margin-top: 0.5rem;">
+                  Specify Location Details <span class="required-mark">*</span>
+                </label>
+                <input 
+                  type="text" 
+                  id="item-location-other" 
+                  class="report-input" 
+                  placeholder="e.g. Science Block 3rd Floor Room 302"
+                >
+              </div>
+            </div>
+
+          </section>
+        </div>
+
+        <!-- FULL-WIDTH SECTION: DESCRIPTION ("Tell us more") -->
+        <section class="report-card" aria-labelledby="desc-heading">
+          <div class="report-card-header" style="display: flex; align-items: center; justify-content: space-between;">
+            <div>
+              <h2 class="report-card-title" id="desc-heading">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                Tell us more
+              </h2>
+              <p class="report-card-subtitle">Provide key visual characteristics like color, brand, or contents.</p>
+            </div>
+            <span class="char-count-badge" id="desc-char-count">0 / 300 characters</span>
+          </div>
+
+          <div class="report-form-group">
+            <div class="report-input-wrapper">
+              <textarea 
+                id="item-description" 
+                class="report-input" 
+                maxlength="300"
+                placeholder="Describe the item and anything that might help identify it..." 
+                required
+              ></textarea>
+            </div>
+          </div>
+        </section>
+
+        <!-- FULL-WIDTH SECTION: IDENTIFYING DETAILS -->
+        <section class="report-card" aria-labelledby="ident-heading">
+          <div class="report-card-header">
+            <h2 class="report-card-title" id="ident-heading">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+              Identifying Details
+            </h2>
+            <p class="report-card-subtitle">Add details that only the real owner would know. This protects against wrongful claims.</p>
+          </div>
+
+          <div class="report-form-group">
+            <div class="report-input-wrapper">
+              <input 
+                type="text" 
+                id="item-identifying" 
+                class="report-input" 
+                placeholder="e.g. scratches on back cover, university sticker, initials 'AC' embossed inside..."
+              >
+            </div>
+          </div>
+        </section>
+
+        <!-- FULL-WIDTH SECTION: ADDITIONAL INFORMATION -->
+        <section class="report-card" aria-labelledby="additional-heading">
+          <div class="report-card-header">
+            <h2 class="report-card-title" id="additional-heading">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+              Additional Information
+            </h2>
+            <p class="report-card-subtitle">Optional fields to streamline recovery communication.</p>
+          </div>
+
+          <div class="report-fields-row" style="margin-bottom: 1.25rem;">
+            <div class="report-form-group">
+              <label class="report-label" for="item-value">
+                Approximate Value (Optional)
+              </label>
+              <div class="report-input-wrapper">
+                <input 
+                  type="text" 
+                  id="item-value" 
+                  class="report-input" 
+                  placeholder="e.g. $40 or Under $100"
+                >
+              </div>
+            </div>
+
+            <div class="report-form-group">
+              <label class="report-label">
+                Preferred Contact Method
+              </label>
+              <div class="contact-method-grid">
+                <label class="contact-method-card">
+                  <input type="radio" name="contactMethod" value="Email" checked>
+                  <div class="contact-method-box">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    <span>Campus Email</span>
+                  </div>
+                </label>
+
+                <label class="contact-method-card">
+                  <input type="radio" name="contactMethod" value="Phone">
+                  <div class="contact-method-box">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    <span>Phone</span>
+                  </div>
+                </label>
+
+                <label class="contact-method-card">
+                  <input type="radio" name="contactMethod" value="Portal">
+                  <div class="contact-method-box">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+                    <span>Notification</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SUBMIT BAR -->
+        <div class="report-submit-bar">
+          <div class="report-submit-info">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>
+            <span>Your report will be automatically checked against all new and existing found items.</span>
+          </div>
+
+          <div class="report-submit-actions">
+            <a href="index.html" class="btn btn-outline">Cancel</a>
+            <button type="submit" class="btn btn-primary btn-report-submit" id="btn-submit-report">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+              Submit Lost Report
+            </button>
+          </div>
+        </div>
+
+      </form>
+    </div>
+  </main>
+
+  <!-- ==================== SUCCESS STATE MODAL ==================== -->
+  <div class="success-screen-overlay" id="success-screen-overlay" role="dialog" aria-modal="true" aria-labelledby="success-title">
+    <div class="success-screen-card">
+      <div class="success-icon-badge">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+      </div>
+      <h2 class="success-screen-title" id="success-title">Lost Item Reported!</h2>
+      <p class="success-screen-desc">
+        Your lost item has been added to the CampusFind catalog. We'll help you keep an eye out for possible matches and notify you immediately upon recovery.
+      </p>
+      <div class="success-ticket-pill" id="success-ticket-id">Report Reference: #CF-2026-L1001</div>
+      <div class="success-screen-actions">
+        <a href="index.html?type=lost#items" class="btn btn-primary">View in Lost Items</a>
+        <a href="index.html" class="btn btn-outline">Back to Home</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+        <div>&copy; 2026 CampusFind. All rights reserved. Built for higher education communities.</div>
+        <div class="footer-bottom-links">
+          <a href="index.html">Home</a>
+          <a href="index.html#how-it-works">How It Works</a>
+          <a href="index.html#items">Catalog</a>
+          <a href="index.html#contact">Campus Safety</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/auth.js"></script>
+  <script src="js/report.js"></script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="bgGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111715"/>
+      <stop offset="100%" stop-color="#0a0e0d"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <!-- Background decorative elements -->
+  <rect x="50" y="30" width="500" height="440" rx="40" fill="url(#bgGlow)" stroke="#1d2824" stroke-width="1"/>
+  <circle cx="120" cy="90" r="6" fill="#34d399" opacity="0.45"/>
+  <circle cx="480" cy="80" r="10" fill="#10b981" opacity="0.35"/>
+  <circle cx="510" cy="380" r="8" fill="#34d399" opacity="0.35"/>
+  <circle cx="90" cy="410" r="14" fill="#059669" opacity="0.25"/>
+
+  <!-- Campus Building outline in background -->
+  <path d="M160 380 V240 L240 190 L320 240 V380 H160Z" fill="#131a18" opacity="0.9"/>
+  <path d="M230 190 V160 H250 V190 Z" fill="#1d2824" opacity="0.9"/>
+  <circle cx="240" cy="150" r="12" fill="#10b981" opacity="0.85"/>
+  <rect x="185" y="270" width="24" height="34" rx="4" fill="#1f2d28" opacity="0.9"/>
+  <rect x="228" y="270" width="24" height="34" rx="4" fill="#1f2d28" opacity="0.9"/>
+  <rect x="271" y="270" width="24" height="34" rx="4" fill="#1f2d28" opacity="0.9"/>
+  <rect x="225" y="330" width="30" height="50" rx="3" fill="#050707" opacity="0.9"/>
+
+  <!-- Central Search Portal Pad -->
+  <ellipse cx="330" cy="410" rx="190" ry="32" fill="#10b981" opacity="0.12"/>
+
+  <!-- Main Portal Card -->
+  <g filter="url(#shadow)">
+    <rect x="210" y="110" width="280" height="230" rx="20" fill="url(#cardGrad)" stroke="#1f2a26" stroke-width="2"/>
+
+    <!-- Top header bar on card -->
+    <rect x="210" y="110" width="280" height="42" rx="20" fill="#161d1b"/>
+    <path d="M210 132 H490 V152 H210 Z" fill="#161d1b"/>
+    <circle cx="234" cy="131" r="5" fill="#ef4444"/>
+    <circle cx="250" cy="131" r="5" fill="#f59e0b"/>
+    <circle cx="266" cy="131" r="5" fill="#10b981"/>
+    <rect x="290" y="122" width="160" height="18" rx="9" fill="#0c100f" stroke="#2b3a34"/>
+    <text x="310" y="135" font-family="system-ui, sans-serif" font-size="9" fill="#94a3b8" font-weight="bold">campusfind.edu/match</text>
+
+    <!-- Card Content / Radar Scan -->
+    <circle cx="350" cy="230" r="65" fill="rgba(16,185,129,0.08)" stroke="#065f46" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <circle cx="350" cy="230" r="42" fill="rgba(16,185,129,0.14)" opacity="0.9"/>
+    <circle cx="350" cy="230" r="18" fill="url(#emeraldGrad)"/>
+    <path d="M350 230 L385 195" stroke="#34d399" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Match Found badge inside -->
+    <rect x="290" y="300" width="120" height="26" rx="13" fill="#10b981"/>
+    <text x="350" y="317" font-family="system-ui, sans-serif" font-size="11" fill="#022c22" font-weight="bold" text-anchor="middle">&#10003; 98% Match Found</text>
+  </g>
+
+  <!-- Giant Magnifying Glass -->
+  <g filter="url(#shadow)">
+    <circle cx="190" cy="220" r="60" fill="#0c100f" stroke="#10b981" stroke-width="8"/>
+    <circle cx="190" cy="220" r="48" fill="#10b981" fill-opacity="0.14"/>
+    <path d="M155 195 A 40 40 0 0 1 215 190" stroke="#6ee7b7" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+    <line x1="148" y1="262" x2="105" y2="315" stroke="#161d1b" stroke-width="14" stroke-linecap="round"/>
+    <line x1="148" y1="262" x2="105" y2="315" stroke="#059669" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Item 1: Student ID Card (Top Left) -->
+  <g filter="url(#shadow)">
+    <rect x="70" y="100" width="105" height="66" rx="8" fill="#111715" stroke="#2b3a34" stroke-width="1.5" transform="rotate(-8 120 130)"/>
+    <rect x="78" y="112" width="24" height="28" rx="4" fill="#10b981" transform="rotate(-8 120 130)"/>
+    <circle cx="91" cy="122" r="5" fill="#022c22" transform="rotate(-8 120 130)"/>
+    <path d="M84 135 C84 130 98 130 98 135" stroke="#022c22" stroke-width="2" fill="none" transform="rotate(-8 120 130)"/>
+    <rect x="108" y="114" width="55" height="6" rx="3" fill="#f1f5f9" transform="rotate(-8 120 130)"/>
+    <rect x="108" y="124" width="40" height="5" rx="2" fill="#64748b" transform="rotate(-8 120 130)"/>
+    <rect x="108" y="133" width="48" height="5" rx="2" fill="#34d399" transform="rotate(-8 120 130)"/>
+  </g>
+
+  <!-- Item 2: Wireless Earbuds Case (Top Right) -->
+  <g filter="url(#shadow)">
+    <rect x="440" y="60" width="70" height="55" rx="16" fill="#111715" stroke="#2b3a34" stroke-width="1.5" transform="rotate(12 475 87)"/>
+    <line x1="440" y1="84" x2="510" y2="84" stroke="#2b3a34" stroke-width="1.5" transform="rotate(12 475 87)"/>
+    <circle cx="475" cy="94" r="3" fill="#34d399" transform="rotate(12 475 87)"/>
+  </g>
+
+  <!-- Item 3: Water Bottle (Right Middle) -->
+  <g filter="url(#shadow)">
+    <rect x="460" y="220" width="36" height="95" rx="10" fill="url(#tealGrad)" transform="rotate(-6 478 267)"/>
+    <rect x="466" y="206" width="24" height="16" rx="4" fill="#161d1b" transform="rotate(-6 478 267)"/>
+    <rect x="472" y="198" width="12" height="10" rx="3" fill="#2b3a34" transform="rotate(-6 478 267)"/>
+    <rect x="468" y="248" width="20" height="30" rx="4" fill="#ffffff" opacity="0.2" transform="rotate(-6 478 267)"/>
+    <text x="478" y="267" font-family="system-ui" font-size="8" fill="#ffffff" font-weight="bold" text-anchor="middle" transform="rotate(-6 478 267)">CAMPUS</text>
+  </g>
+
+  <!-- Item 4: Keychain with Keys (Bottom Left) -->
+  <g filter="url(#shadow)">
+    <circle cx="150" cy="340" r="14" fill="none" stroke="#f59e0b" stroke-width="4"/>
+    <rect x="156" y="340" width="38" height="8" rx="2" fill="#94a3b8" transform="rotate(35 156 340)"/>
+    <rect x="180" y="356" width="6" height="5" fill="#64748b" transform="rotate(35 156 340)"/>
+    <rect x="188" y="361" width="6" height="7" fill="#64748b" transform="rotate(35 156 340)"/>
+    <polygon points="120,360 144,342 160,362 136,380" fill="#10b981"/>
+    <circle cx="140" cy="354" r="3" fill="#022c22"/>
+  </g>
+
+  <!-- Floating Pin / Location Marker (Top Center) -->
+  <g filter="url(#shadow)">
+    <path d="M340 50 C323 50 310 63 310 80 C310 102 340 125 340 125 C340 125 370 102 370 80 C370 63 357 50 340 50 Z" fill="#ef4444"/>
+    <circle cx="340" cy="78" r="9" fill="#0c100f"/>
+    <circle cx="340" cy="78" r="5" fill="#ef4444"/>
+  </g>
+
+  <!-- Floating notification badge -->
+  <g filter="url(#shadow)">
+    <rect x="360" y="360" width="170" height="46" rx="23" fill="#111715" stroke="#10b981" stroke-width="1.5"/>
+    <circle cx="385" cy="383" r="14" fill="rgba(16,185,129,0.2)"/>
+    <path d="M380 383 L384 387 L391 379" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="406" y="378" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" fill="#f1f5f9">Item Reconnected!</text>
+    <text x="406" y="393" font-family="system-ui, sans-serif" font-size="9.5" fill="#94a3b8">Library 2F • Just now</text>
+  </g>
+</svg>

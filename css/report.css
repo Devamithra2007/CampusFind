@@ -1,0 +1,713 @@
+/* ===================================================================
+   CAMPUSFIND - REPORT PAGES STYLESHEET (css/report.css)
+   Dedicated, pixel-aligned styling for Report Lost & Report Found
+   =================================================================== */
+
+/* Page Background & Wrapper */
+.report-page-wrapper {
+  background-color: var(--bg-page);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.report-main-content {
+  flex: 1;
+  padding: 2.5rem 0 5rem 0;
+}
+
+.report-container {
+  width: 100%;
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Breadcrumb Navigation */
+.report-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+}
+
+.report-breadcrumb a {
+  color: var(--navy-700);
+  transition: color var(--transition-fast);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.report-breadcrumb a:hover {
+  color: var(--primary);
+}
+
+.report-breadcrumb .breadcrumb-separator {
+  color: var(--slate-400);
+  font-size: 0.8rem;
+}
+
+.report-breadcrumb .breadcrumb-current {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+/* Page Header */
+.report-page-header {
+  margin-bottom: 2.25rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--slate-200);
+}
+
+.report-header-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.775rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.3rem 0.8rem;
+  border-radius: var(--radius-full);
+  margin-bottom: 0.75rem;
+}
+
+.report-header-badge.lost {
+  background: rgba(239, 68, 68, 0.14);
+  color: #fca5a5;
+  border: 1px solid rgba(239, 68, 68, 0.35);
+}
+
+.report-header-badge.found {
+  background: var(--secondary-light);
+  color: var(--secondary);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+}
+
+.report-page-header h1 {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: var(--navy-900);
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+  margin-bottom: 0.5rem;
+}
+
+.report-page-header p {
+  font-size: 1.0625rem;
+  color: var(--text-muted);
+  max-width: 640px;
+}
+
+/* Main Form Layout Structure */
+.report-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+/* Cards System */
+.report-card {
+  background: var(--bg-card);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-xl);
+  padding: 2rem;
+  box-shadow: var(--shadow-sm);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.report-card:hover {
+  border-color: rgba(16, 185, 129, 0.35);
+  box-shadow: var(--shadow-md);
+}
+
+.report-card-header {
+  margin-bottom: 1.5rem;
+}
+
+.report-card-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--navy-900);
+  letter-spacing: -0.015em;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.25rem;
+}
+
+.report-card-title svg {
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+.report-card-subtitle {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+/* Desktop Two-Column Top Grid */
+.report-top-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 1.75rem;
+  align-items: stretch;
+}
+
+.report-top-grid .report-card {
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Left Card: Image Upload Area --- */
+.upload-dropzone-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.drop-zone {
+  border: 2px dashed var(--slate-300);
+  background: var(--slate-50);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+  position: relative;
+  min-height: 260px;
+}
+
+.drop-zone:hover {
+  background: var(--bg-elevated);
+  border-color: var(--primary);
+}
+
+.drop-zone.dragover {
+  border-color: var(--primary);
+  background: var(--primary-light);
+  transform: scale(0.99);
+}
+
+.drop-zone-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: var(--bg-elevated);
+  border: 1px solid var(--slate-300);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-xs);
+  transition: transform var(--transition-fast);
+}
+
+.drop-zone:hover .drop-zone-icon {
+  transform: scale(1.08);
+}
+
+.drop-zone-primary-text {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--navy-800);
+}
+
+.drop-zone-secondary-text {
+  font-size: 0.825rem;
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.drop-zone-hint {
+  font-size: 0.75rem;
+  color: var(--slate-500);
+  margin-top: 0.25rem;
+}
+
+.file-input-hidden {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+/* Image Preview Container (replaces upload placeholder) */
+.image-preview-wrapper {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  width: 100%;
+  padding: 1rem;
+  background: var(--slate-50);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-lg);
+}
+
+.image-preview-wrapper.active {
+  display: flex;
+}
+
+.preview-thumb-box {
+  width: 100%;
+  max-height: 220px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--bg-page);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--slate-200);
+}
+
+.preview-thumb-box img {
+  max-width: 100%;
+  max-height: 220px;
+  object-fit: contain;
+}
+
+.preview-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0 0.5rem;
+}
+
+.preview-file-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.preview-file-name {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--navy-900);
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.preview-file-size {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.btn-remove-photo {
+  padding: 0.35rem 0.75rem;
+  font-size: 0.775rem;
+  color: var(--danger);
+  border-color: rgba(239, 68, 68, 0.35);
+  background: var(--bg-elevated);
+}
+
+.btn-remove-photo:hover {
+  background: var(--danger-light);
+  border-color: var(--danger);
+  color: var(--danger);
+}
+
+/* --- Form Fields & Inputs --- */
+.report-form-group {
+  margin-bottom: 1.35rem;
+  position: relative;
+}
+
+.report-form-group:last-child {
+  margin-bottom: 0;
+}
+
+.report-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--navy-800);
+  margin-bottom: 0.45rem;
+}
+
+.report-label .required-mark {
+  color: var(--danger);
+  margin-left: 2px;
+}
+
+.report-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.report-input {
+  width: 100%;
+  height: 48px;
+  padding: 0 1rem;
+  background: var(--slate-50);
+  border: 1.5px solid var(--slate-200);
+  border-radius: var(--radius-md);
+  font-size: 0.9375rem;
+  color: var(--navy-900);
+  outline: none;
+  transition: all var(--transition-fast);
+}
+
+.report-input::placeholder {
+  color: var(--slate-400);
+}
+
+.report-input:focus {
+  background: var(--bg-elevated);
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px var(--primary-glow);
+}
+
+select.report-input {
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  background-size: 16px;
+  padding-right: 2.5rem;
+}
+
+textarea.report-input {
+  height: 110px;
+  padding: 0.85rem 1rem;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+/* Two-column Row inside card (Date & Time) */
+.report-fields-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+/* Dynamic Other Location Input Group */
+.other-location-group {
+  margin-top: 0.75rem;
+  display: none;
+  animation: fadeInDown 0.25s ease forwards;
+}
+
+.other-location-group.active {
+  display: block;
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Input Error & Success States */
+.report-input.input-error {
+  border-color: var(--danger);
+  background: rgba(239, 68, 68, 0.08);
+}
+
+.report-input.input-error:focus {
+  box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.18);
+}
+
+.report-input.input-success {
+  border-color: var(--accent);
+}
+
+.field-feedback {
+  font-size: 0.775rem;
+  font-weight: 600;
+  margin-top: 0.35rem;
+  display: none;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.field-feedback.error {
+  display: flex;
+  color: var(--danger);
+}
+
+.field-feedback.success {
+  display: flex;
+  color: #6ee7b7;
+}
+
+/* Character Counter */
+.char-count-badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--slate-500);
+}
+
+.char-count-badge.limit-near {
+  color: var(--warning);
+}
+
+.char-count-badge.limit-reached {
+  color: var(--danger);
+}
+
+/* Radio Group for Contact Options */
+.contact-method-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.85rem;
+  margin-top: 0.4rem;
+}
+
+.contact-method-card {
+  position: relative;
+}
+
+.contact-method-card input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.contact-method-box {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.85rem 1rem;
+  background: var(--slate-50);
+  border: 1.5px solid var(--slate-200);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--navy-800);
+}
+
+.contact-method-card input[type="radio"]:checked + .contact-method-box {
+  background: var(--primary-light);
+  border-color: var(--primary);
+  color: var(--primary);
+  box-shadow: 0 0 0 2px var(--primary-glow);
+}
+
+/* Helper text below sections */
+.section-helper-text {
+  font-size: 0.8125rem;
+  color: var(--slate-500);
+  margin-top: -0.25rem;
+  margin-bottom: 0.85rem;
+  line-height: 1.45;
+}
+
+/* Submit Bar */
+.report-submit-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.75rem 2rem;
+  background: var(--bg-card);
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-sm);
+  margin-top: 0.5rem;
+}
+
+.report-submit-info {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.84rem;
+  color: var(--slate-500);
+}
+
+.report-submit-info svg {
+  color: var(--secondary);
+  flex-shrink: 0;
+}
+
+.report-submit-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn-report-submit {
+  min-width: 230px;
+  height: 52px;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+/* Success Card Overlay & Modal */
+.success-screen-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.78);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  z-index: 2500;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  animation: fadeIn 0.25s ease forwards;
+}
+
+.success-screen-overlay.active {
+  display: flex;
+}
+
+.success-screen-card {
+  background: var(--bg-card);
+  border-radius: var(--radius-xl);
+  padding: 3.5rem 2.5rem;
+  max-width: 540px;
+  width: 100%;
+  text-align: center;
+  box-shadow: var(--shadow-xl);
+  border: 1px solid var(--slate-200);
+  transform: scale(0.96);
+  animation: scaleUp 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleUp {
+  from { transform: scale(0.94); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.success-icon-badge {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: var(--accent-light);
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem auto;
+  box-shadow: 0 10px 25px rgba(16, 185, 129, 0.25);
+}
+
+.success-screen-title {
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: var(--navy-900);
+  letter-spacing: -0.02em;
+  margin-bottom: 0.75rem;
+}
+
+.success-screen-desc {
+  font-size: 1rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  max-width: 440px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.success-ticket-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--slate-100);
+  border: 1px solid var(--slate-200);
+  padding: 0.4rem 1rem;
+  border-radius: var(--radius-full);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--navy-800);
+  margin-bottom: 2rem;
+}
+
+.success-screen-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.success-screen-actions .btn {
+  padding: 0.85rem 1.6rem;
+  font-size: 0.95rem;
+}
+
+/* Responsive Rules for Report Pages */
+@media (max-width: 992px) {
+  .report-top-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .report-page-header h1 {
+    font-size: 2rem;
+  }
+
+  .contact-method-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .report-main-content {
+    padding: 1.5rem 0 3.5rem 0;
+  }
+
+  .report-card {
+    padding: 1.5rem;
+  }
+
+  .report-fields-row {
+    grid-template-columns: 1fr;
+  }
+
+  .report-submit-bar {
+    flex-direction: column;
+    gap: 1.25rem;
+    text-align: center;
+    padding: 1.5rem;
+  }
+
+  .report-submit-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .btn-report-submit {
+    width: 100%;
+  }
+
+  .success-screen-card {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .success-screen-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .success-screen-actions .btn {
+    width: 100%;
+  }
+}

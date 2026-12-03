@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="idBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <filter id="idShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#1e3a8a" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="400" height="300" rx="16" fill="url(#idBg)"/>
+  
+  <!-- Lanyard Strap -->
+  <path d="M200 0 C200 40 185 65 185 80 H215 C215 65 200 40 200 0 Z" fill="#1d4ed8"/>
+  <rect x="190" y="75" width="20" height="15" rx="3" fill="#94a3b8"/>
+  <circle cx="200" cy="88" r="4" fill="#334155"/>
+
+  <!-- ID Card Container -->
+  <g filter="url(#idShadow)" transform="rotate(-3 200 170)">
+    <!-- Card Frame -->
+    <rect x="85" y="70" width="230" height="155" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="85" y="70" width="230" height="34" rx="12" fill="#1e3a8a"/>
+    <rect x="85" y="92" width="230" height="12" fill="#1e3a8a"/>
+    
+    <text x="100" y="90" font-family="system-ui, sans-serif" font-size="10" font-weight="900" fill="#ffffff" letter-spacing="1">METRO STATE UNIVERSITY</text>
+    <text x="100" y="100" font-family="system-ui, sans-serif" font-size="7" fill="#93c5fd">STUDENT IDENTIFICATION CARD</text>
+    
+    <!-- User Photo -->
+    <rect x="100" y="116" width="55" height="65" rx="6" fill="#e2e8f0" stroke="#cbd5e1"/>
+    <circle cx="127" cy="138" r="14" fill="#94a3b8"/>
+    <path d="M109 175 C109 160 145 160 145 175" fill="#64748b"/>
+    
+    <!-- Student Data -->
+    <text x="170" y="132" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" fill="#0f172a">ALEX R. CHEN</text>
+    <text x="170" y="146" font-family="system-ui, sans-serif" font-size="8.5" fill="#64748b">ID: STU-2024-8841</text>
+    <text x="170" y="159" font-family="system-ui, sans-serif" font-size="8.5" fill="#64748b">Dept: Computer Science</text>
+    <rect x="170" y="167" width="58" height="14" rx="7" fill="#dcfce7"/>
+    <text x="199" y="177" font-family="system-ui, sans-serif" font-size="7.5" font-weight="bold" fill="#166534" text-anchor="middle">ACTIVE 2026</text>
+    
+    <!-- Barcode simulation -->
+    <line x1="100" y1="195" x2="100" y2="213" stroke="#1e293b" stroke-width="2"/>
+    <line x1="105" y1="195" x2="105" y2="213" stroke="#1e293b" stroke-width="4"/>
+    <line x1="113" y1="195" x2="113" y2="213" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="118" y1="195" x2="118" y2="213" stroke="#1e293b" stroke-width="3"/>
+    <line x1="125" y1="195" x2="125" y2="213" stroke="#1e293b" stroke-width="2"/>
+    <line x1="130" y1="195" x2="130" y2="213" stroke="#1e293b" stroke-width="4"/>
+    <line x1="138" y1="195" x2="138" y2="213" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="145" y1="195" x2="145" y2="213" stroke="#1e293b" stroke-width="3"/>
+  </g>
+</svg>

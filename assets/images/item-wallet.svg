@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="wallBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="leather" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#27272a"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <filter id="wShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="400" height="300" rx="16" fill="url(#wallBg)"/>
+  <ellipse cx="200" cy="245" rx="130" ry="20" fill="#94a3b8" opacity="0.3"/>
+  <g filter="url(#wShadow)">
+    <!-- Wallet body -->
+    <rect x="90" y="75" width="220" height="150" rx="16" fill="url(#leather)"/>
+    <!-- Stitching effect -->
+    <rect x="96" y="81" width="208" height="138" rx="12" fill="none" stroke="#52525b" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <!-- Card slot pocket -->
+    <path d="M90 135 Q200 150 310 135 V225 H90 Z" fill="#18181b"/>
+    <path d="M96 141 Q200 156 304 141" fill="none" stroke="#52525b" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <!-- Peeking credit/student card -->
+    <rect x="130" y="105" width="140" height="45" rx="6" fill="#3b82f6"/>
+    <rect x="140" y="115" width="30" height="18" rx="3" fill="#fbbf24"/>
+    <rect x="180" y="120" width="75" height="4" rx="2" fill="#93c5fd"/>
+    <!-- Metal badge emblem -->
+    <rect x="250" y="185" width="36" height="22" rx="4" fill="#d4d4d8" stroke="#a1a1aa"/>
+    <circle cx="268" cy="196" r="5" fill="#3f3f46"/>
+  </g>
+</svg>
